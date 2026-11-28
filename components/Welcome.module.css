@@ -1,0 +1,28 @@
+.welcome {
+  padding: 22px 0 12px;
+  text-align: center;
+}
+
+.eyebrow {
+  color: var(--teal);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.welcome h1 {
+  margin-top: 6px;
+  font-family: var(--font-display), cursive;
+  font-size: clamp(2.15rem, 5.6vw, 3.45rem);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+.lead {
+  max-width: 36rem;
+  margin: 10px auto 0;
+  font-size: 1.02rem;
+  line-height: 1.5;
+}

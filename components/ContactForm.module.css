@@ -1,0 +1,65 @@
+.form {
+  display: grid;
+  gap: 14px;
+  padding: 22px;
+  border-radius: 28px;
+  background: #fff;
+  box-shadow: 0 12px 32px rgba(39, 24, 91, 0.08);
+}
+
+.form h2 {
+  font-size: 1.45rem;
+}
+
+.intro {
+  margin-top: -6px;
+  line-height: 1.5;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.field span {
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1.5px solid rgba(39, 24, 91, 0.16);
+  border-radius: 14px;
+  background: #fff;
+  font-size: 1rem;
+}
+
+.field textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.field input:focus,
+.field textarea:focus {
+  border-color: var(--teal);
+  outline: 3px solid rgba(30, 180, 182, 0.28);
+}
+
+.error {
+  color: #9a3412;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.status {
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(134, 212, 195, 0.45);
+  line-height: 1.45;
+}
+
+.submit {
+  width: 100%;
+}

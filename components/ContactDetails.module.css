@@ -1,0 +1,51 @@
+.card {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+  padding: 24px;
+  border-radius: 28px;
+  background:
+    radial-gradient(420px 180px at 100% 0%, rgba(230, 122, 29, 0.18), transparent 60%),
+    linear-gradient(165deg, rgba(134, 212, 195, 0.55), rgba(199, 185, 216, 0.45));
+}
+
+.eyebrow {
+  color: var(--purple);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.card h2 {
+  font-size: 1.7rem;
+  line-height: 1.15;
+}
+
+.text {
+  line-height: 1.55;
+}
+
+.phone {
+  font-family: var(--font-display), cursive;
+  font-size: 2.4rem;
+  line-height: 1;
+  color: var(--ink);
+}
+
+.big {
+  width: 100%;
+}
+
+.social {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.social:hover {
+  color: var(--purple);
+}

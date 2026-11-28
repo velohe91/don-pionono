@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Cupcake con tag">
+  <!-- Reemplazar por la foto del cupcake con tag: public/images/cupcakes.jpg -->
+  <rect width="800" height="800" fill="#f3fbfa"/>
+  <circle cx="400" cy="420" r="270" fill="#86d4c3" opacity="0.3"/>
+  <ellipse cx="400" cy="700" rx="160" ry="18" fill="#27185b" opacity="0.1"/>
+  <path d="M250 470 L315 690 Q400 735 485 690 L550 470 Z" fill="#1eb4b6"/>
+  <path d="M292 478 L332 678" stroke="#86d4c3" stroke-width="14" stroke-linecap="round"/>
+  <path d="M352 474 L372 692" stroke="#14989a" stroke-width="14" stroke-linecap="round"/>
+  <path d="M412 474 L418 694" stroke="#86d4c3" stroke-width="14" stroke-linecap="round"/>
+  <path d="M470 478 L462 684" stroke="#14989a" stroke-width="14" stroke-linecap="round"/>
+  <path d="M230 470 C250 390 310 430 350 360 C385 300 400 250 430 250 C455 300 490 340 540 350 C590 362 610 300 590 430 C575 490 520 500 490 470 C450 530 300 530 250 470 Z" fill="#c7b9d8"/>
+  <path d="M360 340 C390 300 430 320 450 360 C420 390 380 390 360 340 Z" fill="#8059a6" opacity="0.85"/>
+  <circle cx="430" cy="248" r="26" fill="#e67a1d"/>
+  <circle cx="420" cy="238" r="8" fill="#fff" opacity="0.7"/>
+  <path d="M500 300 C560 250 600 280 590 330" fill="none" stroke="#8059a6" stroke-width="3"/>
+  <g transform="translate(575 300) rotate(10)">
+    <rect width="150" height="86" rx="12" fill="#ffffff" stroke="#27185b" stroke-width="4"/>
+    <circle cx="22" cy="22" r="6" fill="none" stroke="#27185b" stroke-width="3"/>
+    <path d="M48 32 h70" stroke="#1eb4b6" stroke-width="4" stroke-linecap="round"/>
+    <path d="M48 50 h48" stroke="#e67a1d" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="118" cy="58" r="10" fill="#e67a1d"/>
+  </g>
+</svg>

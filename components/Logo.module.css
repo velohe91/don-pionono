@@ -1,0 +1,45 @@
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  color: var(--ink);
+}
+
+.wordmark {
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-display), cursive;
+  font-size: 1.7rem;
+  line-height: 0.85;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.wordmark small {
+  margin-top: 5px;
+  font-family: var(--font-raleway), "Segoe UI", sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--teal);
+}
+
+.light {
+  color: #fff;
+}
+
+.light .wordmark small {
+  color: var(--mint);
+}
+
+@media (max-width: 420px) {
+  .wordmark {
+    font-size: 1.28rem;
+  }
+
+  .wordmark small {
+    display: none;
+  }
+}

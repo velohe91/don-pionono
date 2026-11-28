@@ -1,0 +1,25 @@
+.section {
+  padding: 28px 0 8px;
+}
+
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 24px;
+  padding: 22px;
+  border-radius: 28px;
+  background: #fff;
+  box-shadow: 0 12px 32px rgba(39, 24, 91, 0.08);
+}
+
+.inner h2 {
+  font-size: clamp(1.35rem, 3vw, 1.8rem);
+}
+
+.inner p {
+  max-width: 46ch;
+  margin-top: 6px;
+  line-height: 1.5;
+}
