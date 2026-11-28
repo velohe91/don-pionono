@@ -1,12 +1,12 @@
 import type { Product } from "@/types/product";
 
 export function formatPrice(amount: number): string {
-  return `$${amount.toFixed(2)}`;
+  return new Intl.NumberFormat("en-US", {
+    style: "currency",
+    currency: "USD",
+  }).format(amount);
 }
 
-export function formatProductPrice(
-  product: Pick<Product, "price" | "priceSuffix">,
-): string {
-  const amount = formatPrice(product.price);
-  return product.priceSuffix ? `${amount} ${product.priceSuffix}` : amount;
+export function formatProductPrice(product: Pick<Product, "price">): string {
+  return formatPrice(product.price);
 }
