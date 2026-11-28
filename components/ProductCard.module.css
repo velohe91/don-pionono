@@ -23,7 +23,7 @@
 .media {
   position: relative;
   display: block;
-  aspect-ratio: 1;
+  aspect-ratio: 4 / 5;
   overflow: hidden;
   background: radial-gradient(circle at 50% 42%, #ffffff, #d7f3ec 72%);
 }
@@ -106,7 +106,7 @@
 }
 
 .feature .media {
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 4 / 5;
 }
 
 @media (max-width: 380px) {

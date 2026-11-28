@@ -1,36 +1,26 @@
 Imágenes de Don Pionono
 =======================
 
-Hoy hay dibujos de reserva para que el sitio se vea completo.
-Cuando tengas las fotos reales, guárdalas con estos nombres y
-cambia la ruta `image` en lib/products.ts (y el logo en components/Logo.tsx).
+El sitio usa estos PNG:
 
-logo.svg
-  Logo principal de color. Si el archivo oficial es PNG, usa logo.png
-  y actualiza el src en components/Logo.tsx.
+logo.png
+  Logo principal de color. Lo muestra la barra y el pie.
 
-caja-pasteles.jpg
-  Foto de la caja turquesa / empaque especial.
+caja-pasteles.png
+  Caja turquesa de empaque especial.
   Producto: Caja de pasteles.
-  Reserva actual: caja-pasteles.svg
 
-galletas.jpg
-  Foto del sticker circular sobre la galleta.
+galletas.png
+  Sticker circular sobre la galleta.
   Producto: Galletas artesanales.
-  Reserva actual: galletas.svg
 
-cupcakes.jpg
-  Foto del cupcake con tag.
+cupcakes.png
+  Cupcake con tag.
   Producto: Cupcakes.
-  Reserva actual: cupcakes.svg
 
-brownies.jpg
-  Foto de la bolsa blanca con brownie.
+brownies.png
+  Bolsa blanca con brownie.
   Producto: Brownies.
-  Reserva actual: brownies.svg
 
-Ejemplo, cuando la foto de las galletas ya esté en esta carpeta:
-
-  image: "/images/galletas.jpg"
-
-Las fotos cuadradas (o 4:5) se ven mejor en las tarjetas.
+Para sumar otra foto, guárdala en esta carpeta y apunta `image`
+en lib/products.ts, por ejemplo "/images/galletas.png".

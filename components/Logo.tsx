@@ -11,15 +11,16 @@ export function Logo({ tone = "dark" }: Props) {
 
   return (
     <Link href="/" className={className} aria-label="Don Pionono, inicio">
-      {/*
-        Logo principal de color.
-        Para usar el archivo oficial, reemplaza public/images/logo.svg
-        o cambia el src si el archivo es logo.png.
-      */}
-      <Image src="/images/logo.svg" alt="" width={46} height={46} />
-      <span className={styles.wordmark}>
-        Don Pionono
-        <small>pastelería artesanal</small>
+      <span className={styles.mark}>
+        {/* Logo principal de color: public/images/logo.png */}
+        <Image
+          src="/images/logo.png"
+          alt=""
+          width={1080}
+          height={1080}
+          priority
+          className={styles.image}
+        />
       </span>
     </Link>
   );

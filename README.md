@@ -28,24 +28,24 @@ npm run lint
 ## Antes de publicar
 
 1. **WhatsApp.** El teléfono que se muestra es `7755 2233`. El enlace usa el número internacional de `lib/site.ts` (`whatsappE164`). Hoy está como El Salvador (`503`). Si el local está en otro país, cambia ese valor y vuelve a desplegar.
-2. **Fotos.** En `public/images/` hay dibujos de reserva. La guía de cada archivo está en `public/images/LEEME.txt` y en los comentarios de `lib/products.ts`.
-3. **Precios.** Los del catálogo son de ejemplo. Cámbialos en `lib/products.ts`.
-4. **Logo.** La marca usa `public/images/logo.svg`. Si tienes el logo oficial, reemplaza ese archivo.
+2. **Precios.** Los del catálogo son de ejemplo. Cámbialos en `lib/products.ts`.
 
 ## Imágenes
 
-| Archivo | Qué va ahí |
-| --- | --- |
-| `public/images/logo.svg` | Logo principal de color |
-| `public/images/caja-pasteles.jpg` | Caja turquesa de empaque especial |
-| `public/images/galletas.jpg` | Sticker circular sobre la galleta |
-| `public/images/cupcakes.jpg` | Cupcake con tag |
-| `public/images/brownies.jpg` | Bolsa blanca con brownie |
+El sitio usa los PNG de `public/images/`:
 
-Cuando agregues una foto, actualiza `image` en `lib/products.ts`. Ejemplo:
+| Archivo | Qué es |
+| --- | --- |
+| `public/images/logo.png` | Logo principal de color |
+| `public/images/caja-pasteles.png` | Caja turquesa de empaque especial |
+| `public/images/galletas.png` | Sticker circular sobre la galleta |
+| `public/images/cupcakes.png` | Cupcake con tag |
+| `public/images/brownies.png` | Bolsa blanca con brownie |
+
+Para agregar otra foto, guárdala en esa carpeta y actualiza `image` en `lib/products.ts`:
 
 ```ts
-image: "/images/galletas.jpg",
+image: "/images/galletas.png",
 ```
 
 ## Tipografía

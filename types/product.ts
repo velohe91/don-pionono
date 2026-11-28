@@ -7,7 +7,7 @@ export type Product = {
   price: number;
   /** Aclara la unidad: "c/u", "la bolsa", "el empaque". */
   priceSuffix?: string;
-  /** Ruta pública, por ejemplo /images/galletas.svg */
+  /** Ruta pública, por ejemplo /images/galletas.png */
   image: string;
   imageAlt: string;
   category: string;

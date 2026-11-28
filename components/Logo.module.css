@@ -1,45 +1,39 @@
 .brand {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  gap: 10px;
-  min-width: 0;
   color: var(--ink);
 }
 
-.wordmark {
-  display: flex;
-  flex-direction: column;
-  font-family: var(--font-display), cursive;
-  font-size: 1.7rem;
-  line-height: 0.85;
-  letter-spacing: 0.01em;
-  white-space: nowrap;
+.mark {
+  display: block;
+  width: 112px;
+  height: 62px;
+  overflow: hidden;
 }
 
-.wordmark small {
-  margin-top: 5px;
-  font-family: var(--font-raleway), "Segoe UI", sans-serif;
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--teal);
+.image {
+  width: 112px;
+  height: 112px;
+  max-width: none;
+  object-fit: cover;
+  object-position: center;
+  margin-top: -25px;
 }
 
-.light {
-  color: #fff;
-}
-
-.light .wordmark small {
-  color: var(--mint);
+.light .mark {
+  background: #fff;
+  border-radius: 14px;
 }
 
 @media (max-width: 420px) {
-  .wordmark {
-    font-size: 1.28rem;
+  .mark {
+    width: 96px;
+    height: 54px;
   }
 
-  .wordmark small {
-    display: none;
+  .image {
+    width: 96px;
+    height: 96px;
+    margin-top: -21px;
   }
 }
