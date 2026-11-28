@@ -33,7 +33,7 @@ export function ProductBrowser({ products, featured = [] }: Props) {
             <div className={styles.bandHead}>
               <p className={styles.eyebrow}>Recomendados</p>
               <h2 id="mas-pedidos">Los más pedidos</h2>
-              <p>Lo que más sale del horno. Si se acaba, te proponemos algo cercano.</p>
+              <p>Nuestros favoritos, elegidos una y otra vez. ¡Descubre por qué todos los quieren!</p>
             </div>
             <ul className={styles.featureGrid}>
               {featured.map((product) => (
