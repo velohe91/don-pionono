@@ -3,10 +3,8 @@ export type Product = {
   slug: string;
   name: string;
   description: string;
-  /** Precio de ejemplo, en dólares. */
+  /** Precio en dólares estadounidenses. */
   price: number;
-  /** Aclara la unidad: "c/u", "la bolsa", "el empaque". */
-  priceSuffix?: string;
   /** Ruta pública, por ejemplo /images/galletas.png */
   image: string;
   imageAlt: string;
