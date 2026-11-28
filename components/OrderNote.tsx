@@ -10,7 +10,7 @@ export function OrderNote() {
       <div className={`container ${styles.inner}`}>
         <div>
           <h2 id="pedido-titulo">¿Lo quieres para hoy o para regalo?</h2>
-          <p>Escríbenos y lo armamos juntos. Te confirmamos sabor, horario y total en el chat.</p>
+          <p>Escríbenos y lo armamos juntos. Coordinamos sabor y horario por el chat.</p>
         </div>
         <a className="dp-btn dp-btn-orange" href={href} target="_blank" rel="noopener noreferrer">
           <WhatsAppIcon />
