@@ -9,8 +9,8 @@ export function OrderNote() {
     <section className={styles.section} aria-labelledby="pedido-titulo">
       <div className={`container ${styles.inner}`}>
         <div>
-          <h2 id="pedido-titulo">¿Lo quieres para hoy o para regalo?</h2>
-          <p>Escríbenos y lo armamos juntos. Coordinamos sabor y horario por el chat.</p>
+          <h2 id="pedido-titulo">¿Tienes algo especial en mente?</h2>
+          <p>Cuéntanos tu idea y preparemos algo a tu gusto. ¡Hagamos de tu ocasión algo especial!</p>
         </div>
         <a className="dp-btn dp-btn-orange" href={href} target="_blank" rel="noopener noreferrer">
           <WhatsAppIcon />
