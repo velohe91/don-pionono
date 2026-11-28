@@ -27,7 +27,7 @@ export const products: Product[] = [
     image: "/images/caja-pasteles.png",
     imageAlt: "Caja turquesa de pasteles de Don Pionono",
     category: "Pasteles",
-    highlight: "Para regalar",
+    highlight: "Para compartir",
   },
   {
     id: "galletas",
