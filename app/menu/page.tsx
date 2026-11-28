@@ -16,7 +16,7 @@ export default function MenuPage() {
         <PageHeader
           eyebrow="La vitrina"
           title="Menú"
-          lead="Todo lo que puedes pedir hoy. Los precios son de referencia y te confirmamos el total por WhatsApp antes de hornear."
+          lead="Todo lo que puedes pedir hoy. Los precios son de referencia."
         />
       </div>
       <ProductBrowser products={products} />
