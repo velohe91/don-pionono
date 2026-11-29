@@ -1,27 +1,22 @@
 import type { Metadata, Viewport } from "next";
-import { Chewy, Raleway } from "next/font/google";
+import localFont from "next/font/local";
+import { Raleway } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/Navbar";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 import { site } from "@/lib/site";
 import "./globals.css";
 
-/**
- * Motteka (Arterfak Project) es la fuente prevista para el logo:
- * display, bouncy y con carácter. No está en Google Fonts y su licencia
- * es comercial, así que el sitio usa Chewy como sustituta.
- * Para pasar a Motteka, guarda la webfont con licencia en public/fonts/
- * y cambia este bloque por next/font/local. El detalle está en el README.
- */
 const raleway = Raleway({
   subsets: ["latin"],
   display: "swap",
   variable: "--font-raleway",
 });
 
-const chewy = Chewy({
-  subsets: ["latin"],
+const motteka = localFont({
+  src: "../public/fonts/motteka-motteka-400.woff",
   weight: "400",
+  style: "normal",
   display: "swap",
   variable: "--font-display",
 });
@@ -76,7 +71,7 @@ const jsonLd = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="es" className={`${raleway.variable} ${chewy.variable}`}>
+    <html lang="es" className={`${raleway.variable} ${motteka.variable}`}>
       <body>
         <Navbar />
         <main id="contenido">{children}</main>
