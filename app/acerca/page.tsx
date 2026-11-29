@@ -4,9 +4,9 @@ import { PageHeader } from "@/components/PageHeader";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
-  title: "Acerca de",
+  title: "Nuestra Historia",
   description:
-    "La historia de Don Pionono: pastelería artesanal en tandas pequeñas, con calma y empaques hechos a mano.",
+    "Conoce la historia de Don Pionono, un negocio familiar de panadería y repostería nacido en 2001 en Santa Ana.",
 };
 
 export default function AboutPage() {
@@ -14,24 +14,37 @@ export default function AboutPage() {
     <article className="container">
       <PageHeader
         eyebrow="La casa"
-        title="Endulzamos despacio"
-        lead="Pastelería, panadería y postres artesanales. La misma cocina de siempre, con caja turquesa y sticker redondo."
+        title="Nuestra Historia"
+        lead="Una historia familiar que comenzó en 2001 y que, desde entonces, sigue creciendo alrededor del pan, la repostería y el cariño por lo que hacemos."
       />
 
       <div className={styles.story}>
         <p>
-          Don Pionono nace de una cocina que se queda chica los domingos. De bandejas que esperan su turno, de recetas
-          escritas al margen y de esa pregunta que siempre aparece: ¿alcanza para compartir?
+          Don Pionono tiene sus raíces en un negocio familiar que nació en 2001, después del terremoto del 13 de enero.
+          Lo que comenzó como una pequeña panadería y repostería familiar, con pan tradicional y una variedad de
+          productos horneados, poco a poco se convirtió en mucho más.
         </p>
         <p>
-          Seguimos horneando así. En tandas pequeñas, con el horno de la casa y el tiempo que cada masa pide. La caja
-          turquesa, el sticker circular y el tag del cupcake no son un disfraz: son la forma de llevar ese cuidado hasta
-          la puerta.
+          Con el paso de los años, nuestro trabajo comenzó a llegar a más personas. Recibimos pedidos para distribuir
+          nuestros productos en diferentes tiendas locales y seguimos creciendo, aprendiendo y perfeccionando cada
+          receta.
+        </p>
+        <p>
+          Después de más de dos décadas de experiencia en panadería y repostería, decidimos darle un nombre a todo ese
+          camino: Don Pionono.
+        </p>
+        <p>
+          Hoy somos un negocio familiar ubicado en el departamento de Santa Ana, donde seguimos compartiendo con las
+          familias pan de calidad, elaborado con recetas propias que hemos mejorado y cuidado a lo largo de los años.
+        </p>
+        <p>
+          Actualmente puedes encontrarnos en PedidosYa para entregas en Santa Ana y también realizar tus pedidos
+          directamente por WhatsApp.
         </p>
       </div>
 
       <blockquote className={styles.quote}>
-        <p>Si un brownie pide cinco minutos más, se los damos.</p>
+        <p>Más de dos décadas de tradición, dedicación y sabor familiar.</p>
       </blockquote>
 
       <section className={styles.section} aria-labelledby="filosofia">
@@ -40,16 +53,20 @@ export default function AboutPage() {
           <li className={styles.value}>
             <h3>Ingredientes claros</h3>
             <p>
-              Mantequilla, chocolate, huevos, azúcar, vainilla. Si no lo diríamos en voz alta, no entra en la receta.
+              Buscamos ingredientes de calidad para crear sabores únicos y especiales. Porque creemos que lo bueno comienza desde la elección de cada ingrediente.
             </p>
           </li>
           <li className={styles.value}>
-            <h3>Tandas pequeñas</h3>
-            <p>Preferimos hornear de nuevo a tener una vitrina cansada. Lo que sale, sale ese día.</p>
+            <h3>Recetas con historia</h3>
+            <p>
+              Cada receta guarda años de experiencia, tradición familiar y pequeños detalles que hemos perfeccionado con el tiempo.
+            </p>
           </li>
           <li className={styles.value}>
             <h3>Empaque con cariño</h3>
-            <p>La caja, la bolsa y el sticker se arman a mano. También son parte del regalo.</p>
+            <p>
+              Nos encanta cuidar cada detalle para que tu pedido llegue tan especial como el momento en que decides compartirlo.
+            </p>
           </li>
         </ul>
       </section>
@@ -60,29 +77,37 @@ export default function AboutPage() {
           <li className={styles.step}>
             <span>1</span>
             <div>
-              <h3>Nos escribes</h3>
-              <p>Por WhatsApp nos dices qué se te antoja, para cuántos y para cuándo.</p>
+              <h3>Haces tu pedido</h3>
+              <p>
+                Puedes elegir tus favoritos directamente desde nuestro menú en PedidosYa. ¿Tienes algo especial en mente? Escríbenos por WhatsApp y cuéntanos qué se te antoja, para cuántas personas y para cuándo lo necesitas.
+              </p>
             </div>
           </li>
           <li className={styles.step}>
             <span>2</span>
             <div>
               <h3>Lo preparamos</h3>
-              <p>Masas, rellenos y cubiertas salen en la cantidad del pedido, no de más.</p>
+              <p>
+                Preparamos nuestras mezclas, masas y rellenos, cuidando cada detalle para que disfrutes productos frescos y recién hechos.
+              </p>
             </div>
           </li>
           <li className={styles.step}>
             <span>3</span>
             <div>
               <h3>Lo horneamos</h3>
-              <p>Si pide unos minutos más, se queda. No apuramos un brownie ni una galleta.</p>
+              <p>
+                Cada producto tiene su propio tiempo de horneado para lograr ese sabor, textura y aroma que tanto disfrutas.
+              </p>
             </div>
           </li>
           <li className={styles.step}>
             <span>4</span>
             <div>
               <h3>Lo empacamos</h3>
-              <p>Caja, bolsa o tag, y te avisamos cuando está listo para pasar o para regalar.</p>
+              <p>
+                Preparamos cada pedido con el empaque adecuado y lo dejamos listo para que llegue hasta ti y puedas disfrutarlo.
+              </p>
             </div>
           </li>
         </ol>

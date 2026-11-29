@@ -101,7 +101,7 @@ export function ProductModal({ product, onClose }: Props) {
             {product.description}
           </p>
           <p className={styles.price}>{formatProductPrice(product)}</p>
-          <p className={styles.note}>Precio de referencia. Te confirmamos el total por WhatsApp.</p>
+          <p className={styles.note}>Precio de referencia.</p>
           <a className={`dp-btn dp-btn-orange ${styles.cta}`} href={href} target="_blank" rel="noopener noreferrer">
             <WhatsAppIcon />
             Pedir por WhatsApp

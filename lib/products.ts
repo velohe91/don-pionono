@@ -27,7 +27,7 @@ export const products: Product[] = [
     image: "/images/caja-pasteles.png",
     imageAlt: "Caja turquesa de pasteles de Don Pionono",
     category: "Pasteles",
-    highlight: "Para regalar",
+    highlight: "Para compartir",
   },
   {
     id: "galletas",
@@ -36,7 +36,6 @@ export const products: Product[] = [
     description:
       "Horneadas en tandas pequeñas, con el sticker circular de Don Pionono. Crujientes en el borde y suaves en el centro.",
     price: 6.5,
-    priceSuffix: "el empaque",
     image: "/images/galletas.png",
     imageAlt: "Galleta artesanal con el sticker circular de Don Pionono",
     category: "Galletas",
@@ -49,7 +48,6 @@ export const products: Product[] = [
     description:
       "Decorados a mano y con su tag. Quedan bien en un cumpleaños chico o cuando el antojo pide algo lindo, no solo dulce.",
     price: 3.5,
-    priceSuffix: "c/u",
     image: "/images/cupcakes.png",
     imageAlt: "Cupcake decorado con el tag de Don Pionono",
     category: "Cupcakes",
@@ -62,7 +60,6 @@ export const products: Product[] = [
     description:
       "Chocolate intenso, empacado en la bolsa blanca. Húmedo por dentro, con la orilla apenas crocante. Se come lento.",
     price: 4.25,
-    priceSuffix: "la bolsa",
     image: "/images/brownies.png",
     imageAlt: "Brownie de chocolate en la bolsa blanca de Don Pionono",
     category: "Brownies",

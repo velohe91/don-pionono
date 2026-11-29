@@ -21,13 +21,13 @@ export async function Footer() {
       <div className={`container ${styles.grid}`}>
         <div>
           <Logo tone="light" />
-          <p className={styles.blurb}>{site.tagline}. Hechos en casa, en tandas chicas.</p>
+          <p className={styles.blurb}>Repostería, galletas, cupcakes y más. Preparados con mucho cariño.</p>
         </div>
         <nav aria-label="Pie de página">
-          <p className={styles.colTitle}>La casa</p>
+          <p className={styles.colTitle}>Descubre Don Pionono</p>
           <div className={styles.links}>
             <Link href="/menu">Menú</Link>
-            <Link href="/acerca">Acerca de</Link>
+            <Link href="/acerca">Nuestra Historia</Link>
             <Link href="/contacto">Contacto</Link>
           </div>
         </nav>
@@ -46,7 +46,7 @@ export async function Footer() {
         </div>
       </div>
       <div className="container">
-        <p className={styles.copy}>© {year} Don Pionono. Hecho con calma.</p>
+        <p className={styles.copy}>© {year} Don Pionono.</p>
       </div>
     </footer>
   );

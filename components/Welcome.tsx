@@ -6,7 +6,7 @@ export function Welcome() {
       <p className={styles.eyebrow}>Don Pionono</p>
       <h1>¿Qué se te antoja hoy?</h1>
       <p className={styles.lead}>
-        Pasteles, galletas, cupcakes y brownies. Hechos a mano, en tandas chicas, listos para pedir por WhatsApp.
+        Repostería, galletas, cupcakes y más. Preparados con mucho cariño. ¡Elige tu favorito y haz tu pedido!
       </p>
     </section>
   );
