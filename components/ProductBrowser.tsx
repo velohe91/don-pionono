@@ -24,7 +24,7 @@ export function ProductBrowser({ products, featured = [] }: Props) {
             </li>
           ))}
         </ul>
-        <p className={styles.priceNote}>Precios de referencia. Te confirmamos el total por WhatsApp.</p>
+        <p className={styles.priceNote}>Precios de referencia.</p>
       </div>
 
       {featured.length > 0 ? (
