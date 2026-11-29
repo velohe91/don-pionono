@@ -21,7 +21,7 @@ export async function Footer() {
       <div className={`container ${styles.grid}`}>
         <div>
           <Logo tone="light" />
-          <p className={styles.blurb}>{site.tagline}. Hechos en casa, en tandas chicas.</p>
+          <p className={styles.blurb}>Repostería, galletas, cupcakes y más. Preparados con mucho cariño.</p>
         </div>
         <nav aria-label="Pie de página">
           <p className={styles.colTitle}>La casa</p>
