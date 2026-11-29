@@ -77,29 +77,37 @@ export default function AboutPage() {
           <li className={styles.step}>
             <span>1</span>
             <div>
-              <h3>Nos escribes</h3>
-              <p>Por WhatsApp nos dices qué se te antoja, para cuántos y para cuándo.</p>
+              <h3>Haces tu pedido</h3>
+              <p>
+                Puedes elegir tus favoritos directamente desde nuestro menú en PedidosYa. ¿Tienes algo especial en mente? Escríbenos por WhatsApp y cuéntanos qué se te antoja, para cuántas personas y para cuándo lo necesitas.
+              </p>
             </div>
           </li>
           <li className={styles.step}>
             <span>2</span>
             <div>
               <h3>Lo preparamos</h3>
-              <p>Masas, rellenos y cubiertas salen en la cantidad del pedido, no de más.</p>
+              <p>
+                Preparamos nuestras mezclas, masas y rellenos, cuidando cada detalle para que disfrutes productos frescos y recién hechos.
+              </p>
             </div>
           </li>
           <li className={styles.step}>
             <span>3</span>
             <div>
               <h3>Lo horneamos</h3>
-              <p>Si pide unos minutos más, se queda. No apuramos un brownie ni una galleta.</p>
+              <p>
+                Cada producto tiene su propio tiempo de horneado para lograr ese sabor, textura y aroma que tanto disfrutas.
+              </p>
             </div>
           </li>
           <li className={styles.step}>
             <span>4</span>
             <div>
               <h3>Lo empacamos</h3>
-              <p>Caja, bolsa o tag, y te avisamos cuando está listo para pasar o para regalar.</p>
+              <p>
+                Preparamos cada pedido con el empaque adecuado y lo dejamos listo para que llegue hasta ti y puedas disfrutarlo.
+              </p>
             </div>
           </li>
         </ol>
