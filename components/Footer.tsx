@@ -46,7 +46,7 @@ export async function Footer() {
         </div>
       </div>
       <div className="container">
-        <p className={styles.copy}>© {year} Don Pionono. Hecho con calma.</p>
+        <p className={styles.copy}>© {year} Don Pionono.</p>
       </div>
     </footer>
   );
