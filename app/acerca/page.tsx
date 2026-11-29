@@ -53,16 +53,20 @@ export default function AboutPage() {
           <li className={styles.value}>
             <h3>Ingredientes claros</h3>
             <p>
-              Mantequilla, chocolate, huevos, azúcar, vainilla. Si no lo diríamos en voz alta, no entra en la receta.
+              Buscamos ingredientes de calidad para crear sabores únicos y especiales. Porque creemos que lo bueno comienza desde la elección de cada ingrediente.
             </p>
           </li>
           <li className={styles.value}>
-            <h3>Tandas pequeñas</h3>
-            <p>Preferimos hornear de nuevo a tener una vitrina cansada. Lo que sale, sale ese día.</p>
+            <h3>Recetas con historia</h3>
+            <p>
+              Cada receta guarda años de experiencia, tradición familiar y pequeños detalles que hemos perfeccionado con el tiempo.
+            </p>
           </li>
           <li className={styles.value}>
             <h3>Empaque con cariño</h3>
-            <p>La caja, la bolsa y el sticker se arman a mano. También son parte del regalo.</p>
+            <p>
+              Nos encanta cuidar cada detalle para que tu pedido llegue tan especial como el momento en que decides compartirlo.
+            </p>
           </li>
         </ul>
       </section>
